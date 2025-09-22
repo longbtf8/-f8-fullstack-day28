@@ -1,0 +1,133 @@
+:root {
+  --border: #1f2937;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #0a1220;
+  color: #fff;
+}
+h1 {
+  margin: 30px;
+  text-align: center;
+  font-size: 24px;
+}
+h2 {
+  font-size: 18px;
+}
+section.card,
+section.posts,
+.todo-list {
+  margin: 0 40px;
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 15px;
+}
+section.card > * {
+  margin-bottom: 10px;
+}
+button {
+  background-color: #38bdf8;
+  border: none;
+  padding: 3px;
+  border-radius: 3px;
+}
+.hidden {
+  display: none;
+}
+.userError {
+  color: #fca5a5;
+}
+.userLoading {
+  opacity: 0.8;
+}
+.result_content {
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+.result_content > * {
+  margin-bottom: 8px;
+}
+section.posts {
+  margin-top: 20px;
+}
+.post_content {
+  margin-top: 10px;
+  border-radius: 10px;
+  padding: 10px 0 10px 10px;
+  line-height: 1.6;
+  border: 1px solid var(--border);
+}
+.wrap-comment {
+  margin-top: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  max-height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  transition: all 0.3s linear;
+}
+.wrap-comment.show {
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 10px 10px;
+  visibility: visible;
+  max-height: 100%;
+}
+.todo-list {
+  margin-top: 10px;
+  line-height: 2;
+}
+.todo-list > * {
+  padding-left: 10px;
+}
+.load-todo,
+.todos {
+  padding-left: 10px;
+}
+.todos {
+  padding: 0px;
+  border-radius: 0px;
+  border: 0px solid var(--border);
+  visibility: hidden;
+  transition: all 0.3s linear;
+}
+.todos.show {
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  visibility: visible;
+}
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.status {
+  color: #f87171;
+  border: 20px;
+  height: 20px;
+  min-width: 50px;
+  border-color: #7f1d1d;
+  text-align: center;
+  white-space: nowrap;
+  background: rgba(248, 113, 113, 0.15);
+  margin-right: 10px;
+}
+.status.done {
+  background: rgba(34, 197, 94, 0.15);
+  color: #22c55e;
+  border-color: #14532d;
+}
+button {
+  cursor: pointer;
+}
+.more_post_list {
+  color: #fff;
+  margin-top: 20px;
+}

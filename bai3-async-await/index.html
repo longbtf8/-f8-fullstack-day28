@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./reset.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>bai1-xhr-callback</title>
+  </head>
+  <body>
+    <h1>XHR với Callback Pattern</h1>
+    <section class="card">
+      <h2>Chức năng 1: User Profile Card</h2>
+      <div class="card__input">
+        <label for="userIdInput">Nhập User ID</label>
+        <input id="userIdInput" type="number" min="1" />
+        <button class="findIdUser">Tìm User</button>
+      </div>
+      <div class="userLoading">Đang tải</div>
+      <div class="userError"></div>
+      <div class="userResult"></div>
+    </section>
+    <section class="posts">
+      <h2>Chức năng 2: Posts với Comments</h2>
+      <div class="post-list">
+        <div class="post_content">
+          <p>Title Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p>id user id</p>
+          <p>
+            body Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Sapiente unde eos ex voluptatum laborum distinctio incidunt. Illo
+            quasi est perferendis fugit magni molestias vel ipsam animi,
+            pariatur, earum sit distinctio.
+          </p>
+          <button>Comment</button>
+          <div class="wrap-comment">
+            <div>Loading...</div>
+            <div class="author">Email</div>
+            <div class="comments-list">
+              Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto
+              impedit vel temporibus, neque consequuntur accusamus sit
+              voluptatibus assumenda error, ipsam alias ex minus atque
+              voluptatum aspernatur. At minima atque porro.
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more_post_list">Xem Thêm</button>
+    </section>
+    <section class="todo-list">
+      <h2>Chức năng 3 : Todo List với Filter</h2>
+      <div class="wrap-todo">
+        <label for="todo-list">Nhập User ID :</label>
+        <input id="todo-list" type="number" min="1" max="10" />
+        <button class="submit">Nộp</button>
+        <br />
+
+        <button class="all-todo">Tất cả(0)</button>
+        <button class="finished">Đã Hoàn Thành(0)</button>
+        <button class="unfinished">Chưa Hoàn Thành(0)</button>
+        <div class="load-todo">Loading...</div>
+        <div class="todos">
+          <div class="todo-item">
+            <div>Nhiem vu</div>
+            <button class="status">Chưa Hoàn Thành</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script src="./app.js"></script>
+  </body>
+</html>
